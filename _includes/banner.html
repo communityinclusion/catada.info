@@ -1,11 +1,9 @@
-
-
-
-
 <div class="container" role="banner">
     <div class="row">
         <div class="col-md-12">
-            <h1><a href="{{ site.baseurl }}/" aria-label="Home"><img src="{{ site.baseurl }}/assets/CATADA_2025_web.png" class="img-fluid" alt="Catada: Center for Assistive Technology ACT Data Assistance"/></a></h1>
+            {%- comment -%} The logo is the page's H1 only on the home page; other pages have their own H1. {%- endcomment -%}
+            {%- if page.url == "/" or page.url == "/index.html" -%}{%- assign logo_tag = "h1" -%}{%- else -%}{%- assign logo_tag = "div" -%}{%- endif %}
+            <{{ logo_tag }} class="site-logo"><a href="{{ site.baseurl }}/"><img src="{{ site.baseurl }}/assets/CATADA_2025_web.png" class="img-fluid" alt="Catada: Center for Assistive Technology ACT Data Assistance"/></a></{{ logo_tag }}>
         </div>
         
     </div>

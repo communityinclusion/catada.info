@@ -372,3 +372,22 @@ display: block;
     border: 1px solid #5157AD;
         width: 80%;
 }
+
+/* Site logo in the banner: an h1 on the home page, a div elsewhere. Same look either way. */
+.site-logo {
+	margin-top: 0;
+	margin-bottom: 20px;
+	padding-bottom: 9px;
+	border-bottom: 1px solid #eee;
+	font-size: 2.5rem;
+	line-height: 1.2;
+}
+
+/* Charts page title: an h1 for structure, styled like the h2 it replaced. */
+h1#chartTitle {
+	color: #256497;
+	font-size: 2rem;
+	margin-bottom: .5rem;
+	padding-bottom: 0;
+	border-bottom: 0;
+}

@@ -27,18 +27,32 @@ ul#servicesflow {
 	font-size: 14px;
 
 }
-#servicesflow li a {
+#servicesflow li .flow-step {
 
    height: 42px;
 	display: flex;
 align-items: center;
 }
 
+/* Steps with tooltips are buttons: drop the browser button look so they match the arrows. */
+#servicesflow button.flow-step {
+	border: 0;
+	margin: 0;
+	font: inherit;
+	line-height: inherit;
+	text-align: left;
+	cursor: default;
+}
+#servicesflow button.flow-step:focus-visible {
+	outline: 3px solid #000;
+	outline-offset: 2px;
+}
 
 
 
 
-#servicesflow .step1 a {
+
+#servicesflow .step1 .flow-step {
 	background: #b12c27;
 padding: 4px ;
 font-weight: 700;
@@ -54,7 +68,7 @@ font-weight: 700;
 
 
 
-#servicesflow .step1 a::before  {
+#servicesflow .step1 .flow-step::before  {
 	content: "";
 	position: absolute;
 	top: 50%;
@@ -66,7 +80,7 @@ font-weight: 700;
 }
 
 
-#servicesflow .step1 a::after {
+#servicesflow .step1 .flow-step::after {
 	content: "";
 	position: absolute;
 	top: 50%;
@@ -76,7 +90,7 @@ font-weight: 700;
     	border-left: 14px solid #b12c27;
 	right: -13.75px;
 }
-#servicesflow .step2 a, #servicesflow .step3 a, #servicesflow .step4 a, #servicesflow .step5 a  {
+#servicesflow .step2 .flow-step, #servicesflow .step3 .flow-step, #servicesflow .step4 .flow-step, #servicesflow .step5 .flow-step  {
 	background: #bd5151;
 padding: 4px ;
 	float: left;
@@ -87,7 +101,7 @@ padding: 4px ;
 
 
 
-#servicesflow .step2 a::before, #servicesflow .step3 a::before, #servicesflow .step4 a::before, #servicesflow .step5 a::before {
+#servicesflow .step2 .flow-step::before, #servicesflow .step3 .flow-step::before, #servicesflow .step4 .flow-step::before, #servicesflow .step5 .flow-step::before {
 	content: "";
 	position: absolute;
 	top: 50%;
@@ -100,7 +114,7 @@ padding: 4px ;
 
 
 
-#servicesflow .step2 a::after, #servicesflow .step3 a::after, #servicesflow .step4 a::after, #servicesflow .step5 a::after  {
+#servicesflow .step2 .flow-step::after, #servicesflow .step3 .flow-step::after, #servicesflow .step4 .flow-step::after, #servicesflow .step5 .flow-step::after  {
 	content: "";
 	position: absolute;
 	top: 50%;
@@ -111,22 +125,22 @@ padding: 4px ;
 	right: -13.75px;
 }
 
-	#servicesflow  .step2 a:hover,#servicesflow  .step3 a:hover,#servicesflow  .step4 a:hover,#servicesflow  .step5 a:hover{
+	#servicesflow  .step2 .flow-step:hover, #servicesflow .step2 .flow-step:focus,#servicesflow  .step3 .flow-step:hover, #servicesflow .step3 .flow-step:focus,#servicesflow  .step4 .flow-step:hover, #servicesflow .step4 .flow-step:focus,#servicesflow  .step5 .flow-step:hover, #servicesflow .step5 .flow-step:focus{
 	  background: #b12c27;
 	}
 
-#servicesflow .step2 a:hover::before, #servicesflow .step3 a:hover::before, #servicesflow .step4 a:hover::before, #servicesflow .step5 a:hover::before{
+#servicesflow .step2 .flow-step:hover::before, #servicesflow .step2 .flow-step:focus::before, #servicesflow .step3 .flow-step:hover::before, #servicesflow .step3 .flow-step:focus::before, #servicesflow .step4 .flow-step:hover::before, #servicesflow .step4 .flow-step:focus::before, #servicesflow .step5 .flow-step:hover::before, #servicesflow .step5 .flow-step:focus::before{
 	  border-color: #b12c27  #b12c27  #b12c27 transparent;
 	  }
 
-	  	#servicesflow  .step2 a:hover::after, #servicesflow  .step3 a:hover::after, #servicesflow  .step4 a:hover::after, #servicesflow  .step5 a:hover::after{
+	  	#servicesflow  .step2 .flow-step:hover::after, #servicesflow .step2 .flow-step:focus::after, #servicesflow  .step3 .flow-step:hover::after, #servicesflow .step3 .flow-step:focus::after, #servicesflow  .step4 .flow-step:hover::after, #servicesflow .step4 .flow-step:focus::after, #servicesflow  .step5 .flow-step:hover::after, #servicesflow .step5 .flow-step:focus::after{
 	  border-left-color: #b12c27;
 	}
 
 
 
 
- #servicesflow .step6 a {
+ #servicesflow .step6 .flow-step {
 	background: #256497;
 padding: 4px ;
 font-weight: 700;
@@ -137,7 +151,7 @@ font-weight: 700;
 }
 
 
- #servicesflow .step6 a::before {
+ #servicesflow .step6 .flow-step::before {
 	content: "";
 	position: absolute;
 	top: 50%;
@@ -149,7 +163,7 @@ font-weight: 700;
 }
 
 
-#servicesflow .step6 a::after {
+#servicesflow .step6 .flow-step::after {
 	content: "";
 	position: absolute;
 	top: 50%;
@@ -162,7 +176,7 @@ font-weight: 700;
 
 
 
-  #servicesflow .step7 a,   #servicesflow .step8 a {
+  #servicesflow .step7 .flow-step,   #servicesflow .step8 .flow-step {
 	background: #537A9B;
 padding: 4px ;
 	float: left;
@@ -174,7 +188,7 @@ padding: 4px ;
 
 
 
-  #servicesflow .step7 a::before, #servicesflow .step8 a::before {
+  #servicesflow .step7 .flow-step::before, #servicesflow .step8 .flow-step::before {
 	content: "";
 	position: absolute;
 	top: 50%;
@@ -185,7 +199,7 @@ padding: 4px ;
 	left: -13.75px;
 }
 
-  #servicesflow .step7 a::after, #servicesflow .step8 a::after {
+  #servicesflow .step7 .flow-step::after, #servicesflow .step8 .flow-step::after {
 	content: "";
 	position: absolute;
 	top: 50%;
@@ -197,15 +211,15 @@ padding: 4px ;
 }
 
 
-	#servicesflow  .step7 a:hover,#servicesflow  .step8 a:hover{
+	#servicesflow  .step7 .flow-step:hover, #servicesflow .step7 .flow-step:focus,#servicesflow  .step8 .flow-step:hover, #servicesflow .step8 .flow-step:focus{
 	  background: #256497;
 	}
 
-#servicesflow .step7 a:hover::before, #servicesflow .step8 a:hover::before{
+#servicesflow .step7 .flow-step:hover::before, #servicesflow .step7 .flow-step:focus::before, #servicesflow .step8 .flow-step:hover::before, #servicesflow .step8 .flow-step:focus::before{
 	  border-color: #256497 #256497 #256497 transparent;
 	  }
 
-	  	#servicesflow  .step7 a:hover::after, #servicesflow  .step8 a:hover::after{
+	  	#servicesflow  .step7 .flow-step:hover::after, #servicesflow .step7 .flow-step:focus::after, #servicesflow  .step8 .flow-step:hover::after, #servicesflow .step8 .flow-step:focus::after{
 	  border-left-color: #256497;
 	}
 
@@ -245,7 +259,7 @@ padding: 4px ;
 .shadebox-trans{
 background-color:#fffef8;}
 
-.shadebox h1 {	text-transform:uppercase;font-size: 36px ; text-align: center;color: #256497;
+.shadebox h1, .shadebox .shadebox-title {	margin-bottom: 20px; padding-bottom: 9px; border-bottom: 1px solid #eee; text-transform:uppercase;font-size: 36px ; text-align: center;color: #256497;
  }
 .shadebox h3 {font-size: 18px;border-bottom:#dddddc solid 2px;text-align:center; font-weight: 700;}
 
